@@ -59,6 +59,7 @@ Pick 4–5. Wording leans backend/AI; swap the last bullet for the practices one
 - LaunchDarkly `waitlist-landing-page-variant` flag with separate Test / Production environments (PR #12).
 - PostHog analytics + error boundary at the app root.
 - Render deploys, with production secrets mirrored from Doppler (PRs #12, #14).
+- Vercel preview deployment of the frontend on every PR.
 
 **Code and data**
 - `reasoner.py` orchestrates only; all prompts live in `llm_client.py`; thresholds live in one module.
