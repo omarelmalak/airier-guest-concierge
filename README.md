@@ -6,7 +6,7 @@
 
 &nbsp;
 
-<img src="https://github.com/user-attachments/assets/17140c7d-d9ec-4ea8-aa1f-07fd3e1ee1d3" alt="Airier landing page: The host that never sleeps" width="900">
+<img src="frontend/src/assets/property-showcase.jpg" alt="Modern single-storey home with a pool at sunset" width="900">
 
 &nbsp;
 
