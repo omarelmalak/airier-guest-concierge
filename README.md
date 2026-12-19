@@ -252,6 +252,7 @@ flowchart LR
 | Feature flags | **LaunchDarkly** `waitlist-landing-page-variant` flag switches the landing page between waitlist and standard variants, with separate Test and Production environments |
 | Product analytics + errors | **PostHog** provider and error boundary at the app root |
 | Deployment | Services deployed on **Render**, with production secrets and model settings mirrored from Doppler |
+| Preview deploys | **Vercel** builds a preview of the frontend on every PR |
 
 **Code and data design**
 
@@ -406,7 +407,7 @@ Managed in Doppler (dev + prod configs).
 | Layer | Stack |
 |---|---|
 | Frontend | React 18, TypeScript 5, Vite 5, Tailwind 3, shadcn/ui, TanStack Query, React Router 6, Sonner, LaunchDarkly, PostHog |
-| Tooling | GitHub Actions, Doppler, Render, Cursor rules + review |
+| Tooling | GitHub Actions, Doppler, Render, Vercel previews, Cursor rules + review |
 | Backend | Ruby 3.3.1, Rails 8.1, Puma, cohere-ruby, pgvector via a custom `Types::Vector` |
 | Worker | Python, Flask, Celery + Beat, RabbitMQ, google-genai, Cohere, Google Cloud Translate, Twilio |
 | Data | Supabase Postgres + pgvector, Supabase Auth |
