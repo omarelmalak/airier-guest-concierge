@@ -6,7 +6,7 @@
 
 &nbsp;
 
-<img src="frontend/src/assets/property-showcase.jpg" alt="Modern single-storey home with a pool at sunset" width="900">
+<img src="docs/images/hero.gif" alt="Airier answering guest questions about the pool, towels, quiet hours and nearby restaurants" width="900">
 
 &nbsp;
 
