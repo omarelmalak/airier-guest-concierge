@@ -6,6 +6,10 @@
 
 &nbsp;
 
+<img src="https://github.com/user-attachments/assets/17140c7d-d9ec-4ea8-aa1f-07fd3e1ee1d3" alt="Airier landing page: The host that never sleeps" width="900">
+
+&nbsp;
+
 [![Rails](https://img.shields.io/badge/API-Rails%208-CC0000?style=for-the-badge&logo=rubyonrails&logoColor=white)](backend/)
 [![Worker](https://img.shields.io/badge/Worker-Flask%20%2B%20Celery-3776AB?style=for-the-badge&logo=python&logoColor=white)](worker/)
 [![Frontend](https://img.shields.io/badge/Dashboard-React%20%2B%20Vite-61DAFB?style=for-the-badge&logo=react&logoColor=black)](frontend/)
